@@ -1,0 +1,5 @@
+*
+!app/*.py
+!app/szablon.html
+!app/wgraj.js
+!app/logowanie.html

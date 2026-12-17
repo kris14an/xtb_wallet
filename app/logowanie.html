@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mój portfel: logowanie</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light;--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--border:rgba(11,11,11,.18);--down:#b92a2b;--s1:#257de0}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--border:rgba(255,255,255,.2);--down:#f07f80;--s1:#338ced}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:20px;background:var(--page);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+form{width:100%;max-width:360px;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:28px 24px}
+h1{font-size:22px;margin:0 0 20px}
+label{display:block;color:var(--ink2);font-size:14px;margin-bottom:16px}
+input,button{font:inherit;width:100%;border-radius:8px;padding:10px 12px}
+input{display:block;margin-top:4px;color:var(--ink);background:var(--page);border:1px solid var(--border)}
+button{cursor:pointer;border:0;background:var(--ink);color:var(--surface);font-weight:600;margin-top:4px}
+:focus-visible{outline:2px solid var(--s1);outline-offset:1px}
+.blad{color:var(--down);margin:0 0 16px}
+</style></head><body>
+<form method="post" action="/logowanie">
+<h1>Mój portfel</h1>
+<!--BLAD-->
+<label>Login<input name="login" value="<!--LOGIN-->" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
+<label>Hasło<input name="haslo" type="password" autocomplete="current-password" required></label>
+<button>Zaloguj się</button>
+</form>
+</body></html>
